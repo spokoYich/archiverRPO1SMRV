@@ -1,7 +1,7 @@
 import javax.swing.*;
 
 public class Main {
-    private static final String ENGINE_PATH = "../engine.exe";
+    private static final String ENGINE_PATH = "C:\\Users\\106010387\\Desktop\\RLE_Archiver\\engine\\engine.exe";
 
     public static void main(String[] args) {
         try {

@@ -43,7 +43,6 @@ public class ArchiverFrame extends JFrame {
         filePanel.add(outputField);
         filePanel.add(browseOutputBtn);
 
-        // Панель кнопок действий
         JPanel actionPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 5));
         compressBtn = new JButton("Сжать (-c)");
         decompressBtn = new JButton("Распаковать (-d)");
@@ -54,14 +53,12 @@ public class ArchiverFrame extends JFrame {
         actionPanel.add(compressBtn);
         actionPanel.add(decompressBtn);
 
-        // Область логов
         logArea = new JTextArea();
         logArea.setEditable(false);
         logArea.setFont(new Font("Monospaced", Font.PLAIN, 12));
         JScrollPane scrollPane = new JScrollPane(logArea);
         scrollPane.setBorder(BorderFactory.createTitledBorder("Статус выполнения"));
 
-        // Сборка окна
         JPanel topContainer = new JPanel(new BorderLayout());
         topContainer.add(filePanel, BorderLayout.CENTER);
         topContainer.add(actionPanel, BorderLayout.SOUTH);
